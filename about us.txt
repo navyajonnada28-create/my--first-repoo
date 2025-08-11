@@ -1,3 +1,0 @@
-NAME: NAVYA SAPTHIKA JONNADA
-COURSE: BSC-Computer Science
-LEARNED ABOUT GITHUB: Github is a platform where people can store,share, and work together on code. 
